@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-orchestrate",
+  "name": "Orchestrate",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Automation orchestrator for personal & knowledge workflows",
+  "author": "LStkTrail",
+  "authorUrl": "https://github.com/LStkTrail",
+  "isDesktopOnly": false
+}
